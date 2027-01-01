@@ -45,7 +45,7 @@ dependencies = [
 
 [project.optional-dependencies]
 gpu = [
-    "bitsandbytes==0.50.2; sys_platform == 'darwin'",
+    "bitsandbytes==0.51.0; sys_platform == 'darwin'",
     "bitsandbytes>=0.45.5; sys_platform == 'linux'",
     "vllm==0.34.0; sys_platform == 'linux'",
 ]
@@ -56,7 +56,7 @@ dev = [
     "pytest-rerunfailures>=15.0",
     "ruff>=0.17.6,<0.18",  # sync'ed with .pre-commit-config
     "prek>=0.5.12",
-    "ty==0.0.112",  # pinned: ty is pre-1.0 and diagnostics change between releases
+    "ty==1.5.0",  # pinned: ty is pre-1.0 and diagnostics change between releases
     "twine>=6.1",
     "ipykernel>=6.25",
 ]
